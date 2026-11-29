@@ -1,7 +1,7 @@
 [project]
 name = "pecker-ml"
 version = "0.1.0"
-description = "Python and ML side of the pecker project; nest V1 pilot repository"
+description = "Python and ML side of the pecker project; weaver V1 pilot repository"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []

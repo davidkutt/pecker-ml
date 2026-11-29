@@ -1,6 +1,6 @@
 # pecker-ml
 
-Python and ML side of the pecker project. Currently a toolchain skeleton and the Python pilot repository for nest V1.
+Python and ML side of the pecker project. Currently a toolchain skeleton and the Python pilot repository for weaver V1.
 
 ```bash
 uv sync
