@@ -2,7 +2,7 @@
 
 ## Project
 
-pecker-ml is the Python and ML side of the pecker project and the Python pilot repository for nest V1 (the Pi configuration in `davidkutt/pecker-nest`). For now it is a toolchain skeleton: one dependency-free module (`src/pecker_ml/stats.py`) with tests, so agents and quality gates have real code to work on. The ML stack is not chosen yet.
+pecker-ml is the Python and ML side of the pecker project and the Python pilot repository for weaver V1 (the Pi configuration in `davidkutt/weaver-coding-agent`). For now it is a toolchain skeleton: one dependency-free module (`src/pecker_ml/stats.py`) with tests, so agents and quality gates have real code to work on. The ML stack is not chosen yet.
 
 ## Commands
 
